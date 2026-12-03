@@ -1,5 +1,3 @@
-username
-password
-captch
-authentification
-
+Hi ,I'm Ayush kumar from jharkhand 
+and i just graduated in 2026
+ive completed bachler of comp science
